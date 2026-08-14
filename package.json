@@ -1,0 +1,18 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint": "oxlint ."
+  },
+  "devDependencies": {
+    "eslint-plugin-regexp": "^3.2.0",
+    "oxlint": "^1.78.0"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^11.21.0",
+      "onFail": "download"
+    }
+  }
+}
